@@ -1,0 +1,1 @@
+half_width = sprite_get_height(sColl_Alley_2)/2;
